@@ -1,16 +1,23 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "stampshelf",
+  "title": "Stamp Shelf",
+  "description": "Spend an imaginary dollar at a London, Ontario stamp dealer in the winter of 1891–92. Build an order from the original advertised packets.",
+  "category": "explorers",
+  "tags": [
+    "philately",
+    "stamps",
+    "postal history",
+    "Canadian Philatelist",
+    "collectibles",
+    "1892"
+  ],
+  "icon": "mail",
+  "url": "/stampshelf/",
+  "source": "https://github.com/jsdyer/stampshelf",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Selected advertised packet prices from page two of the January 1892 Canadian Philatelist."
   }
 }
